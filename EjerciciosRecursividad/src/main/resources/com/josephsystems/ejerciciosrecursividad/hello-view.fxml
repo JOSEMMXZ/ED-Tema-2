@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml"
+         fx:controller="com.josephsystems.ejerciciosrecursividad.RecursividadController">
+
+    <tabs>
+        <Tab text="Factorial">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtFactorial" promptText="Introduce n"/>
+                    <Button text="Calcular" onAction="#calcularFactorial"/>
+                    <Label fx:id="lblFactorial"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Fibonacci">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtFibonacci" promptText="Introduce n"/>
+                    <Button text="Calcular" onAction="#calcularFibonacci"/>
+                    <Label fx:id="lblFibonacci"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Potencia">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtPotenciaBase" promptText="Base"/>
+                    <TextField fx:id="txtPotenciaExp" promptText="Exponente"/>
+                    <Button text="Calcular" onAction="#calcularPotencia"/>
+                    <Label fx:id="lblPotencia"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="MCD">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtMcdA" promptText="a"/>
+                    <TextField fx:id="txtMcdB" promptText="b"/>
+                    <Button text="Calcular" onAction="#calcularMcd"/>
+                    <Label fx:id="lblMcd"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Arreglo">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <Button text="Procesar" onAction="#procesarArreglo"/>
+                    <Label fx:id="lblArreglo"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Caminos">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtCaminos" promptText="Número de adoquines"/>
+                    <Button text="Calcular" onAction="#calcularCaminos"/>
+                    <Label fx:id="lblCaminos"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Función X">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <TextField fx:id="txtFuncionXa" promptText="a"/>
+                    <TextField fx:id="txtFuncionXb" promptText="b"/>
+                    <Button text="Calcular" onAction="#calcularFuncionX"/>
+                    <Label fx:id="lblFuncionX"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="Islas">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <Button text="Contar" onAction="#contarIslas"/>
+                    <Label fx:id="lblIslas"/>
+                </children>
+            </VBox>
+        </Tab>
+
+        <Tab text="MinMax">
+            <VBox spacing="10" padding="15">
+                <children>
+                    <Button text="Calcular" onAction="#calcularMinMax"/>
+                    <Label fx:id="lblMinMax"/>
+                </children>
+            </VBox>
+        </Tab>
+    </tabs>
+</TabPane>
+d

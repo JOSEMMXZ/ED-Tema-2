@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.josephsystems.ejerciciosrecursividad.HelloController">
+
+    <top>
+        <Label text="MENÚ DE RECURSIVIDAD"
+               style="-fx-font-size:24px; -fx-padding:10;" />
+    </top>
+
+    <center>
+        <VBox spacing="15">
+
+            <!-- PADDING CORRECTO -->
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <TextField fx:id="inputField" promptText="Ingresa un número" />
+
+            <HBox spacing="10">
+
+                <VBox spacing="10">
+                    <Label text="Factorial:" style="-fx-font-weight:bold;" />
+                    <Button text="Factorial 1" onAction="#factorial1"/>
+                    <Button text="Factorial 2" onAction="#factorial2"/>
+                </VBox>
+
+                <VBox spacing="10">
+                    <Label text="Fibonacci:" style="-fx-font-weight:bold;" />
+                    <Button text="Fibonacci 1" onAction="#fibonacci1"/>
+                    <Button text="Fibonacci 2" onAction="#fibonacci2"/>
+                </VBox>
+
+                <VBox spacing="10">
+                    <Label text="Torres de Hanoi:" style="-fx-font-weight:bold;" />
+                    <Button text="Hanoi 1" onAction="#hanoi1"/>
+                    <Button text="Hanoi 2" onAction="#hanoi2"/>
+                </VBox>
+
+            </HBox>
+
+            <TextArea fx:id="outputArea" prefRowCount="15" wrapText="true"/>
+        </VBox>
+    </center>
+
+</BorderPane>

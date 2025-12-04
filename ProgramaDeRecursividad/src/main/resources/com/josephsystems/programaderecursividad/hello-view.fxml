@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER" xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.josephsystems.programaderecursividad.FibonacciController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Cálculo de Fibonacci con Recursividad" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="inputNumber" promptText="Ingrese un número entero"/>
+
+    <Button fx:id="btnCalcular" text="Calcular Fibonacci" onAction="#calcularFibonacci"/>
+
+    <Label fx:id="lblResultado" text="Resultado..." style="-fx-font-size: 14; -fx-text-fill: green;"/>
+</VBox>
